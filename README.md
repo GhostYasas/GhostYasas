@@ -46,18 +46,29 @@
 
 💻 Languages and Tools
 <p align="center">
+  <p align="center">
+  <!-- Row 1: Languages & Databases (9 icons) -->
   <a href="https://www.python.org" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="50" height="50"/></a>
   <a href="https://www.linux.org/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="50" height="50"/></a>
   <a href="https://www.cprogramming.com/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="50" height="50"/></a>
   <a href="https://www.w3schools.com/cpp/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="50" height="50"/></a>
-  <a href="https://www.w3.org/html/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="50" height="50"/></a>
-  <a href="https://www.w3schools.com/css/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="50" height="50"/></a>
   <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="50" height="50"/></a>
-  <a href="https://reactjs.org/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="50" height="50"/></a>
   <a href="https://www.php.net" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="50" height="50"/></a>
   <a href="https://www.mysql.com/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="50" height="50"/></a>
   <a href="https://www.mongodb.com/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="50" height="50"/></a>
   <a href="https://developer.android.com" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="android" width="50" height="50"/></a>
+  <br/><br/>
+  <!-- Row 2: Recon, OSINT & Pentesting Tools (9 icons) -->
+  <a href="https://www.virustotal.com/" target="_blank"><img src="https://cdn.simpleicons.org/virustotal/394EFF" alt="virustotal" width="50" height="50"/></a>
+  <a href="https://www.torproject.org/" target="_blank"><img src="https://cdn.simpleicons.org/torproject/7D4698" alt="tor" width="50" height="50"/></a>
+  <a href="https://www.shodan.io/" target="_blank"><img src="https://cdn.simpleicons.org/searxng/3050FF" alt="osint-search" width="50" height="50"/></a>
+  <a href="https://www.intel.com/" target="_blank"><img src="https://cdn.simpleicons.org/intel/0068B5" alt="intel" width="50" height="50"/></a>
+  <a href="https://nmap.org/" target="_blank"><img src="https://nmap.org/images/sitelogo-nmap.svg" alt="nmap" width="50" height="50"/></a>
+  <a href="https://github.com/owasp-amass/amass" target="_blank"><img src="https://cdn.simpleicons.org/owasp/FFFFFF" alt="amass" width="50" height="50"/></a>
+  <a href="https://sqlmap.org/" target="_blank"><img src="https://cdn.simpleicons.org/gnubash/4EAA25" alt="sqlmap" width="50" height="50"/></a>
+  <a href="https://github.com/OJ/gobuster" target="_blank"><img src="https://cdn.simpleicons.org/go/00ADD8" alt="gobuster" width="50" height="50"/></a>
+  <a href="https://github.com/ffuf/ffuf" target="_blank"><img src="https://cdn.simpleicons.org/kalilinux/557C94" alt="ffuf" width="50" height="50"/></a>
+</p>
 </p>
 
 <!--
@@ -86,7 +97,6 @@
   <img src="./assets/InitiateBLUETEAM.png" width="250" title="Initiate"/>
 </p>
 -->
-<br>
 <div align="center">
   <br>
   <!-- Neon Green Header with Green Shields perfectly aligned -->
@@ -148,11 +158,15 @@
 
 
 
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=GhostYasas&bg_color=0d1117&color=9fef00&line=9fef00&point=ffffff&area=true&hide_border=true" alt="GhostYasas Activity Graph" width="100%" />
-</p>
-
+<div align="center">
+  <table>
+    <tr>
+      <td align="left">
+        <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=15&duration=3000&pause=1000&color=9FEF00&vCenter=true&multiline=true&width=620&height=135&lines=%E2%94%8C%E2%94%80%E2%94%80(syzz%E3%89%BFkali)-%5B~%2Frecon%5D;%E2%94%94%E2%94%80%24+whoami+%26%26+cat+status.json;%7B+%22role%22%3A+%22CyberSecurity+Student+%40+SLIIT%22%2C;%20%20%22arsenal%22%3A+%5B%22Nmap%22%2C+%22Amass%22%2C+%22SQLMap%22%2C+%22ffuf%22%5D%2C;%20%20%22mission%22%3A+%22OSINT+%26+Web+App+Pentesting%22+%7D" alt="Kali Terminal" />
+      </td>
+    </tr>
+  </table>
+</div>
 
 
 <!-- Neon Green Header -->
