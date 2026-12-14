@@ -47,7 +47,7 @@
 💻 Languages and Tools
 <p align="center">
   <p align="center">
-  <!-- Row 1: Languages & Databases (9 icons) -->
+  <!-- Row 1: Languages & Databases (9 icons) 
   <a href="https://www.python.org" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="50" height="50"/></a>
   <a href="https://www.linux.org/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="50" height="50"/></a>
   <a href="https://www.cprogramming.com/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="50" height="50"/></a>
@@ -57,7 +57,7 @@
   <a href="https://www.mysql.com/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="50" height="50"/></a>
   <a href="https://www.mongodb.com/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="50" height="50"/></a>
   <a href="https://developer.android.com" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="android" width="50" height="50"/></a>
-  <br/><br/>
+  <br/><br/>   -->
   <!-- Row 2: Recon, OSINT & Pentesting Tools (9 icons) -->
   <a href="https://www.virustotal.com/" target="_blank"><img src="https://cdn.simpleicons.org/virustotal/394EFF" alt="virustotal" width="50" height="50"/></a>
   <a href="https://www.torproject.org/" target="_blank"><img src="https://cdn.simpleicons.org/torproject/7D4698" alt="tor" width="50" height="50"/></a>
